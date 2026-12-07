@@ -12,10 +12,10 @@ I build things people use every day: Telegram, Discord and VK bots, web panels a
 
 ### Where I work
 
-**[Codera Development](https://github.com/Codera-Development)**
+**[Codera Development](https://github.com/Codera-Development)**<br>
 A small development studio. We build bots, websites, CRMs and desktop software for clients and hand over the full source code. Case studies are on [codera-studio.dev](https://codera-studio.dev).
 
-**[Rodina Guard Team](https://github.com/Rodina-Guard-Team)**
+**[Rodina Guard Team](https://github.com/Rodina-Guard-Team)**<br>
 A high-load moderation platform for the Discord servers and VK chats of Arizona Games and Rodina, used by more than 50,000 people. Since 2023 I have been building the XenForo forum with its own style and 50+ plugins, plus the moderation CRM, the action logs and the VK chat bot.
 
 ### Tech stack
