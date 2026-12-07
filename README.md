@@ -44,8 +44,8 @@ Also: Fastify, grammY, discord.js, vk-io, Socket.IO, XenForo 2.
 
 | Repository | Description |
 | --- | --- |
-| [nt-xenforo-phpstorm](https://github.com/mityakuss-pixel/nt-xenforo-phpstorm) | PhpStorm plugin for XenForo 2 add-on and style development |
-| [nt-server-online](https://github.com/mityakuss-pixel/nt-server-online) | Game server online widget for XenForo 2.3: CS, Minecraft, SA-MP, MTA, FiveM |
-| [nt-new-year](https://github.com/mityakuss-pixel/nt-new-year) | New Year decorations for XenForo 2.3 |
+| [nt-xenforo-phpstorm](https://github.com/mityakuss/nt-xenforo-phpstorm) | PhpStorm plugin for XenForo 2 add-on and style development |
+| [nt-server-online](https://github.com/mityakuss/nt-server-online) | Game server online widget for XenForo 2.3: CS, Minecraft, SA-MP, MTA, FiveM |
+| [nt-new-year](https://github.com/mityakuss/nt-new-year) | New Year decorations for XenForo 2.3 |
 
 <p align="center"><sub>Need a bot, a panel or a site? Write to us at <a href="https://codera-studio.dev">codera-studio.dev</a></sub></p>
