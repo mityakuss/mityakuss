@@ -1,0 +1,51 @@
+<p align="center">
+  <img src="./banner.png" alt="mityakuss, full-stack developer" width="100%">
+</p>
+
+<p align="center">
+  <a href="https://codera-studio.dev"><img src="https://img.shields.io/badge/codera--studio.dev-0b0b0d?style=for-the-badge&logo=googlechrome&logoColor=30d158" alt="codera-studio.dev"></a>
+  <a href="https://github.com/Codera-Development"><img src="https://img.shields.io/badge/Codera_Development-161618?style=for-the-badge&logo=github&logoColor=white" alt="Codera Development"></a>
+  <a href="https://github.com/Rodina-Guard-Team"><img src="https://img.shields.io/badge/Rodina_Guard_Team-161618?style=for-the-badge&logo=github&logoColor=white" alt="Rodina Guard Team"></a>
+</p>
+
+I build things people use every day: Telegram, Discord and VK bots, web panels and CRMs, desktop apps and XenForo add-ons. Most of my work is TypeScript on the backend and frontend, PHP for XenForo, and Rust when it needs to be fast.
+
+### Where I work
+
+**[Codera Development](https://github.com/Codera-Development)**
+A small development studio. We build bots, websites, CRMs and desktop software for clients and hand over the full source code. Case studies are on [codera-studio.dev](https://codera-studio.dev).
+
+**[Rodina Guard Team](https://github.com/Rodina-Guard-Team)**
+A high-load moderation platform for the Discord servers and VK chats of Arizona Games and Rodina, used by more than 50,000 people. Since 2023 I have been building the XenForo forum with its own style and 50+ plugins, plus the moderation CRM, the action logs and the VK chat bot.
+
+### Tech stack
+
+<p>
+  <img src="https://skillicons.dev/icons?i=ts,js,php,rust,kotlin&theme=dark" alt="TypeScript, JavaScript, PHP, Rust, Kotlin" height="48">
+</p>
+<p>
+  <img src="https://skillicons.dev/icons?i=nodejs,nestjs,bun,react,vue,vite,tailwind,tauri&theme=dark" alt="Node.js, NestJS, Bun, React, Vue, Vite, Tailwind, Tauri" height="48">
+</p>
+<p>
+  <img src="https://skillicons.dev/icons?i=postgres,mongodb,redis,prisma,docker,nginx,linux,git&theme=dark" alt="PostgreSQL, MongoDB, Redis, Prisma, Docker, Nginx, Linux, Git" height="48">
+</p>
+
+Also: Fastify, grammY, discord.js, vk-io, Socket.IO, XenForo 2.
+
+### Selected work
+
+| Project | What it is | Stack |
+| --- | --- | --- |
+| **FunPay Launcher** | Sales automation app for FunPay sellers: Windows app, cloud version and a website with a personal account | Rust, Tauri, React, Fastify, MongoDB |
+| **Rodina Guard** | Forum, moderation CRM, action logs and a VK chat bot for a community of 50,000+ people | XenForo, PHP, NestJS, Vue, Fastify, MongoDB |
+| **Mirage RP** | Telegram bot and mini app for video creators, with an admin panel for the team | TypeScript, grammY, Fastify, React, PostgreSQL |
+
+### Open source
+
+| Repository | Description |
+| --- | --- |
+| [nt-xenforo-phpstorm](https://github.com/mityakuss-pixel/nt-xenforo-phpstorm) | PhpStorm plugin for XenForo 2 add-on and style development |
+| [nt-server-online](https://github.com/mityakuss-pixel/nt-server-online) | Game server online widget for XenForo 2.3: CS, Minecraft, SA-MP, MTA, FiveM |
+| [nt-new-year](https://github.com/mityakuss-pixel/nt-new-year) | New Year decorations for XenForo 2.3 |
+
+<p align="center"><sub>Need a bot, a panel or a site? Write to us at <a href="https://codera-studio.dev">codera-studio.dev</a></sub></p>
