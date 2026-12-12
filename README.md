@@ -76,4 +76,14 @@ Also: Fastify, grammY, discord.js, vk-io, Socket.IO, XenForo 2.
 | [nt-server-online](https://github.com/mityakuss/nt-server-online) | Game server online widget for XenForo 2.3: CS, Minecraft, SA-MP, MTA, FiveM |
 | [nt-new-year](https://github.com/mityakuss/nt-new-year) | New Year decorations for XenForo 2.3 |
 
+### Contributions
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mityakuss/mityakuss/output/snake-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/mityakuss/mityakuss/output/snake-light.svg">
+    <img src="https://raw.githubusercontent.com/mityakuss/mityakuss/output/snake-light.svg" alt="Snake eating my contribution graph" width="100%">
+  </picture>
+</p>
+
 <p align="center"><sub>Need a bot, a panel or a site? Write to us at <a href="https://codera-studio.dev">codera-studio.dev</a></sub></p>
