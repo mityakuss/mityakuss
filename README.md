@@ -28,15 +28,35 @@ A high-load moderation platform for the Discord servers and VK chats of Arizona 
 
 ### Tech stack
 
-<p>
-  <img src="https://skillicons.dev/icons?i=ts,js,php,rust,kotlin&theme=dark" alt="TypeScript, JavaScript, PHP, Rust, Kotlin" height="48">
-</p>
-<p>
-  <img src="https://skillicons.dev/icons?i=nodejs,nestjs,bun,react,vue,vite,tailwind,tauri&theme=dark" alt="Node.js, NestJS, Bun, React, Vue, Vite, Tailwind, Tauri" height="48">
-</p>
-<p>
-  <img src="https://skillicons.dev/icons?i=postgres,mongodb,redis,prisma,docker,nginx,linux,git&theme=dark" alt="PostgreSQL, MongoDB, Redis, Prisma, Docker, Nginx, Linux, Git" height="48">
-</p>
+<table>
+  <tr>
+    <td align="center" width="96"><img src="https://skillicons.dev/icons?i=ts&theme=dark" width="44" height="44" alt=""><br><sub>TypeScript</sub></td>
+    <td align="center" width="96"><img src="https://skillicons.dev/icons?i=js&theme=dark" width="44" height="44" alt=""><br><sub>JavaScript</sub></td>
+    <td align="center" width="96"><img src="https://skillicons.dev/icons?i=php&theme=dark" width="44" height="44" alt=""><br><sub>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;PHP&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</sub></td>
+    <td align="center" width="96"><img src="https://skillicons.dev/icons?i=rust&theme=dark" width="44" height="44" alt=""><br><sub>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Rust&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</sub></td>
+    <td align="center" width="96"><img src="https://skillicons.dev/icons?i=kotlin&theme=dark" width="44" height="44" alt=""><br><sub>&nbsp;&nbsp;&nbsp;Kotlin&nbsp;&nbsp;&nbsp;</sub></td>
+    <td align="center" width="96"><img src="https://skillicons.dev/icons?i=nodejs&theme=dark" width="44" height="44" alt=""><br><sub>Node.js</sub></td>
+    <td align="center" width="96"><img src="https://skillicons.dev/icons?i=bun&theme=dark" width="44" height="44" alt=""><br><sub>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Bun&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</sub></td>
+  </tr>
+  <tr>
+    <td align="center" width="96"><img src="https://skillicons.dev/icons?i=nestjs&theme=dark" width="44" height="44" alt=""><br><sub>&nbsp;&nbsp;&nbsp;NestJS&nbsp;&nbsp;&nbsp;</sub></td>
+    <td align="center" width="96"><img src="https://skillicons.dev/icons?i=react&theme=dark" width="44" height="44" alt=""><br><sub>&nbsp;&nbsp;&nbsp;React&nbsp;&nbsp;&nbsp;</sub></td>
+    <td align="center" width="96"><img src="https://skillicons.dev/icons?i=vue&theme=dark" width="44" height="44" alt=""><br><sub>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Vue&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</sub></td>
+    <td align="center" width="96"><img src="https://skillicons.dev/icons?i=vite&theme=dark" width="44" height="44" alt=""><br><sub>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Vite&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</sub></td>
+    <td align="center" width="96"><img src="https://skillicons.dev/icons?i=tailwind&theme=dark" width="44" height="44" alt=""><br><sub>Tailwind</sub></td>
+    <td align="center" width="96"><img src="https://skillicons.dev/icons?i=tauri&theme=dark" width="44" height="44" alt=""><br><sub>&nbsp;&nbsp;&nbsp;Tauri&nbsp;&nbsp;&nbsp;</sub></td>
+    <td align="center" width="96"><img src="https://skillicons.dev/icons?i=prisma&theme=dark" width="44" height="44" alt=""><br><sub>&nbsp;&nbsp;&nbsp;Prisma&nbsp;&nbsp;&nbsp;</sub></td>
+  </tr>
+  <tr>
+    <td align="center" width="96"><img src="https://skillicons.dev/icons?i=postgres&theme=dark" width="44" height="44" alt=""><br><sub>PostgreSQL</sub></td>
+    <td align="center" width="96"><img src="https://skillicons.dev/icons?i=mongodb&theme=dark" width="44" height="44" alt=""><br><sub>MongoDB</sub></td>
+    <td align="center" width="96"><img src="https://skillicons.dev/icons?i=redis&theme=dark" width="44" height="44" alt=""><br><sub>&nbsp;&nbsp;&nbsp;Redis&nbsp;&nbsp;&nbsp;</sub></td>
+    <td align="center" width="96"><img src="https://skillicons.dev/icons?i=docker&theme=dark" width="44" height="44" alt=""><br><sub>&nbsp;&nbsp;&nbsp;Docker&nbsp;&nbsp;&nbsp;</sub></td>
+    <td align="center" width="96"><img src="https://skillicons.dev/icons?i=nginx&theme=dark" width="44" height="44" alt=""><br><sub>&nbsp;&nbsp;&nbsp;Nginx&nbsp;&nbsp;&nbsp;</sub></td>
+    <td align="center" width="96"><img src="https://skillicons.dev/icons?i=linux&theme=dark" width="44" height="44" alt=""><br><sub>&nbsp;&nbsp;&nbsp;Linux&nbsp;&nbsp;&nbsp;</sub></td>
+    <td align="center" width="96"><img src="https://skillicons.dev/icons?i=git&theme=dark" width="44" height="44" alt=""><br><sub>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Git&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</sub></td>
+  </tr>
+</table>
 
 Also: Fastify, grammY, discord.js, vk-io, Socket.IO, XenForo 2.
 
