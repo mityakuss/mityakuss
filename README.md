@@ -8,7 +8,15 @@
   <a href="https://github.com/Rodina-Guard-Team"><img src="https://img.shields.io/badge/Rodina_Guard_Team-161618?style=for-the-badge&logo=github&logoColor=white" alt="Rodina Guard Team"></a>
 </p>
 
-I build things people use every day: Telegram, Discord and VK bots, web panels and CRMs, desktop apps and XenForo add-ons. Most of my work is TypeScript on the backend and frontend, PHP for XenForo, and Rust when it needs to be fast.
+<p>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/typing-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/typing-light.svg">
+    <img src="./assets/typing-light.svg" alt="I build Telegram, Discord and VK bots, web panels and CRMs, desktop apps with Rust and Tauri, XenForo add-ons and styles">
+  </picture>
+</p>
+
+Most of my work is TypeScript on the backend and frontend, PHP for XenForo, and Rust when it needs to be fast.
 
 ### Where I work
 
