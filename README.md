@@ -6,6 +6,7 @@
   <a href="https://codera-studio.dev"><img src="https://img.shields.io/badge/codera--studio.dev-0b0b0d?style=for-the-badge&logo=googlechrome&logoColor=30d158" alt="codera-studio.dev"></a>
   <a href="https://github.com/Codera-Development"><img src="https://img.shields.io/badge/Codera_Development-161618?style=for-the-badge&logo=github&logoColor=white" alt="Codera Development"></a>
   <a href="https://github.com/Rodina-Guard-Team"><img src="https://img.shields.io/badge/Rodina_Guard_Team-161618?style=for-the-badge&logo=github&logoColor=white" alt="Rodina Guard Team"></a>
+  <img src="https://komarev.com/ghpvc/?username=mityakuss&label=Profile+views&color=1a7f37&style=for-the-badge" alt="Profile views">
 </p>
 
 <p>
